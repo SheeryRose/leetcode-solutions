@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/SheeryRose/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/SheeryRose/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/SheeryRose/leetcode-solutions/tree/master/0189-rotate-array) |
+| [0867-transpose-matrix](https://github.com/SheeryRose/leetcode-solutions/tree/master/0867-transpose-matrix) |
 ## Math
 |  |
 | ------- |
@@ -37,4 +38,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/SheeryRose/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+## Matrix
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/SheeryRose/leetcode-solutions/tree/master/0867-transpose-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/SheeryRose/leetcode-solutions/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->

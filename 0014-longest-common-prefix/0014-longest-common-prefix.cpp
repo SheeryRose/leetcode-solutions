@@ -4,8 +4,8 @@ public:
         int n = strs.size();
         if(n==1) return strs[0];
         sort(strs.begin(),strs.end());
-        string first = strs[0];
-        string last = strs[n-1];
+        string first = strs[0]; // word 1
+        string last = strs[n-1]; // word last
         string s = "";
         for(int i=0;i<(min(first.size(),last.size()));i++){
             if(first[i]==last[i]){

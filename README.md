@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/SheeryRose/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/SheeryRose/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/SheeryRose/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
+| [0169-majority-element](https://github.com/SheeryRose/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/SheeryRose/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SheeryRose/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0861-score-after-flipping-matrix](https://github.com/SheeryRose/leetcode-solutions/tree/master/0861-score-after-flipping-matrix) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/SheeryRose/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/SheeryRose/leetcode-solutions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/SheeryRose/leetcode-solutions/tree/master/0242-valid-anagram) |
 ## Dynamic Programming
 |  |
@@ -82,11 +84,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/SheeryRose/leetcode-solutions/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SheeryRose/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/SheeryRose/leetcode-solutions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/SheeryRose/leetcode-solutions/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/SheeryRose/leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/SheeryRose/leetcode-solutions/tree/master/0242-valid-anagram) |
 ## String
@@ -99,4 +103,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/SheeryRose/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/SheeryRose/leetcode-solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/SheeryRose/leetcode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->

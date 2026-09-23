@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/SheeryRose/leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/SheeryRose/leetcode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SheeryRose/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2187-minimum-time-to-complete-trips](https://github.com/SheeryRose/leetcode-solutions/tree/master/2187-minimum-time-to-complete-trips) |
 | [3524-find-x-value-of-array-i](https://github.com/SheeryRose/leetcode-solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/SheeryRose/leetcode-solutions/tree/master/3525-find-x-value-of-array-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/SheeryRose/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/SheeryRose/leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/SheeryRose/leetcode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SheeryRose/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2187-minimum-time-to-complete-trips](https://github.com/SheeryRose/leetcode-solutions/tree/master/2187-minimum-time-to-complete-trips) |
 ## Divide and Conquer
 |  |
 | ------- |
